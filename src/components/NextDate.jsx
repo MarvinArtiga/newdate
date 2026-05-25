@@ -58,7 +58,7 @@ export function NextDate() {
         </h1>
 
         <p className="subtitle">
-          No quiero influenciar tu decisión… pero el verde brilla más.
+          No quiero influenciar tu decisión… pero el azul brilla más.
         </p>
 
         <div className="buttons">
